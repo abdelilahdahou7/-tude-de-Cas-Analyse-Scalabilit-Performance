@@ -1,0 +1,8 @@
+requests
+grpcio
+grpcio-tools
+zeep
+gql[requests]
+locust
+matplotlib
+pandas
